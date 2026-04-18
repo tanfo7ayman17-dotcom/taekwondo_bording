@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>CONTROL</title>
+<style>
+body{background:#111;color:white;font-family:Arial;text-align:center;}
+button{font-size:22px;padding:15px;margin:8px;width:200px;border-radius:10px;}
+.red{background:#ff3b3b;}
+.blue{background:#3b82ff;}
+.green{background:#22c55e;}
+.gray{background:#555;}
+</style>
+</head>
+
+<body>
+
+<h2>🥋 CONTROL PANEL</h2>
+
+<button class="blue" onclick="send('a')">+1 BLUE</button>
+<button class="red" onclick="send('z')">+1 RED</button>
+
+<button onclick="send('q')">GJ BLUE</button>
+<button onclick="send('p')">GJ RED</button>
+
+<button class="green" onclick="send('s')">START</button>
+<button class="gray" onclick="send(' ')">PAUSE</button>
+<button class="gray" onclick="send('r')">RESET</button>
+
+<script>
+function send(key){
+ fetch("http://localhost:3000/"+key);
+}
+</script>
+
+</body>
+</html>
